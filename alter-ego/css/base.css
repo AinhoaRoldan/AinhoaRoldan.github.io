@@ -1,0 +1,35 @@
+/* ===== ALTER EGO · base compartida (lienzo de diseño 1440 x 1024 escalable) ===== */
+@font-face{font-family:"Cinzel";src:url("../fonts/Cinzel.ttf") format("truetype");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/CormorantGaramond-Italic.ttf") format("truetype");font-weight:300 700;font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:#050505;overflow:hidden}
+body{font-family:"Cinzel",serif}
+.marco{position:fixed;inset:0;overflow:hidden}
+.lienzo{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:hidden;transform-origin:0 0;background:#050505}
+:where(.lienzo) a{color:inherit;text-decoration:none}
+.lienzo .tx{margin:0;padding:0}
+.lienzo input,.lienzo select,.lienzo textarea,.lienzo button{font:inherit}
+/* elementos interactivos */
+.enlace,.enlace *{cursor:pointer}
+a.g.enlace:hover>*{filter:brightness(1.13)}
+a.tx.enlace:hover{filter:brightness(1.25)}
+.hot{position:absolute;display:block;background:transparent;cursor:pointer;z-index:50}
+.hot:hover{background:rgba(236,209,11,.10)}
+.hot:focus-visible,.enlace:focus-visible{outline:2px solid #ECD10B;outline-offset:2px}
+.campo-real{position:absolute;background:transparent;border:0;outline:0;color:#2A1606;z-index:40;padding:0}
+.campo-real::placeholder{color:#6B4A22;opacity:.85}
+.campo-real:focus{background:rgba(255,248,220,.35)}
+.insignia{position:absolute;min-width:22px;height:22px;border-radius:11px;background:#7A1218;color:#fff;font:700 12px/22px "Cinzel",serif;text-align:center;padding:0 6px;pointer-events:none;z-index:45;box-shadow:0 2px 5px rgba(0,0,0,.5)}
+.menu-aj{position:absolute;right:30px;top:134px;width:260px;background:#0E0C08;border:1.5px solid #C9A227;outline:1px solid #65502A;outline-offset:-5px;padding:10px;display:none;flex-direction:column;gap:4px;z-index:80}
+.menu-aj.abierto{display:flex}
+.menu-aj a{display:block;padding:11px 14px;font:600 12px "Cinzel",serif;letter-spacing:.18em;color:#F6E27A;border:1px solid transparent}
+.menu-aj a:hover{border-color:#65502A;background:#1A1208}
+.aviso{position:absolute;left:50%;bottom:60px;transform:translateX(-50%);background:#0E0C08;border:1.5px solid #ECD10B;color:#F6E27A;padding:14px 26px;font:600 15px "Cinzel",serif;letter-spacing:.14em;z-index:99;opacity:0;transition:opacity .25s;pointer-events:none;text-align:center}
+.aviso.ver{opacity:1}
+.modal-fondo{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:95;display:none;align-items:center;justify-content:center}
+.modal-fondo.abierto{display:flex}
+.modal{background:#F2E2B8;border:3px solid #2A1606;outline:1px solid #6B4A22;outline-offset:-8px;padding:40px 54px;text-align:center;color:#2A1606;max-width:620px}
+.modal h2{margin:0 0 12px;font:900 26px "Cinzel",serif;letter-spacing:.14em}
+.modal p{margin:6px 0;font:700 22px "Cormorant Garamond",serif;font-style:italic}
+.modal .codigo{font:900 34px "Cinzel",serif;letter-spacing:.2em;color:#7A1218;margin:14px 0 20px}
+.modal button{background:linear-gradient(#F6E27A,#C9A227);border:1px solid #F6E27A;padding:12px 30px;font:800 15px "Cinzel",serif;letter-spacing:.14em;cursor:pointer;color:#150F03}

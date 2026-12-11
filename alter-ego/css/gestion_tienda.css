@@ -1,0 +1,21 @@
+
+.cab{position:absolute;left:0;top:0;width:1440px;height:132px;background:linear-gradient(#050505,#0B0906);border-bottom:1.5px solid #65502A;z-index:20}
+.logo-h{left:52px;top:14px;width:104px;height:104px;z-index:60}.logo-h img{width:100%;height:100%;object-fit:contain}
+.nv{position:absolute;top:50px;font:700 25px 'Cinzel',serif;color:#F4EBD0;z-index:60;letter-spacing:.03em}.nv:hover{color:#ECD10B}
+.n1{left:240px}.n2{left:512px}.rombo{position:absolute;left:478px;top:63px;width:10px;height:10px;background:#ECD10B;transform:rotate(45deg);z-index:60}
+.ic{position:absolute;top:34px;width:100px;text-align:center;font:400 34px/40px serif;color:#ECD10B;z-index:60}.ic small{display:block;font:600 11px 'Cinzel',serif;letter-spacing:.2em;color:#C9A227;margin-top:6px}
+.ic:hover{filter:brightness(1.3)}.i1{left:1070px}.i2{left:1170px}.i3{left:1270px}
+.pie{position:absolute;left:0;top:962px;width:1440px;height:62px;background:#050505;border-top:1.5px solid #65502A;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:0 60px;font:600 12px 'Cinzel',serif;letter-spacing:.2em;color:#9C8A57}
+.pie a:hover{color:#ECD10B}
+.fondo{position:absolute;left:0;top:0;width:1440px;height:1024px}
+.perg{position:absolute;background:url(../img/pergamino_recortado.png) center/100% 100% no-repeat;filter:drop-shadow(0 12px 18px rgba(0,0,0,.6))}
+.boton{position:absolute;display:flex;align-items:center;justify-content:center;background:linear-gradient(#F6E27A,#C9A227);border:1px solid #F6E27A;outline:1px solid #3A2A08;outline-offset:-4px;font:800 20px 'Cinzel',serif;letter-spacing:.18em;color:#150F03;cursor:pointer;z-index:50}
+.boton:hover{filter:brightness(1.12)}
+
+.ban{position:absolute;left:760px;top:170px;width:560px;height:130px;background:rgba(10,8,5,.82);border:2px solid #C9A227;outline:1px solid #65502A;outline-offset:-6px;text-align:center;z-index:5}
+.ban h1{margin:22px 0 8px;font:900 42px 'Cinzel',serif;letter-spacing:.06em;color:#F6E27A}.ban p{margin:0;font:italic 600 19px 'Cormorant Garamond',serif;color:#E7D9A8}
+.etq{position:absolute;display:block;padding:14px 22px;background:rgba(10,8,5,.82);border:1.5px solid #C9A227;font:italic 700 24px 'Cormorant Garamond',serif;color:#F6E27A;z-index:50}
+.etq:hover{background:#1A1208;box-shadow:0 0 18px #ECD10B88}
+.e1{left:140px;top:500px}.e2{left:520px;top:780px}.e3{left:1060px;top:500px}
+.zona{position:absolute;display:block;z-index:40;border-radius:20px}.zona:hover{box-shadow:inset 0 0 40px 6px rgba(236,209,11,.35)}
+.z1{left:140px;top:560px;width:380px;height:300px}.z2{left:520px;top:300px;width:420px;height:360px}.z3{left:1000px;top:460px;width:300px;height:300px}

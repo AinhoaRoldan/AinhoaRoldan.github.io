@@ -1,0 +1,97 @@
+/* Posiciones exactas de la pantalla de Figma · cesta */
+.boton-pagar{position:absolute;background:linear-gradient(#F6E27A,#C9A227);border:1px solid #F6E27A;outline:1px solid #3A2A08;outline-offset:-4px;display:flex;align-items:center;justify-content:center;font:800 20px 'Cinzel',serif;letter-spacing:4px;color:#150F03}.boton-pagar::after{content:'PAGAR'}.boton-pagar:hover{filter:brightness(1.12)}
+.e1{position:absolute;left:0px;top:0px;width:1440px;height:1024px;object-fit:fill;max-width:none}
+.e2{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e3{position:absolute;white-space:pre;left:658.76px;top:263.94px;font-family:"Cinzel",serif;font-weight:700;font-size:30px;line-height:30px;letter-spacing:6px;color:#F6E27A}
+.e4{position:absolute;box-sizing:border-box;left:550px;top:302px;width:156px;height:1.2px;background-color:#C9A227}
+.e5{position:absolute;box-sizing:border-box;left:734px;top:302px;width:156px;height:1.2px;background-color:#C9A227}
+.e6{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e7{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e8{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e9{position:absolute;box-sizing:border-box;left:374px;top:329px;width:290px;height:112px;background-color:rgba(0,0,0,0.45)}
+.e10{position:absolute;box-sizing:border-box;left:369px;top:323px;width:292px;height:114px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e11{position:absolute;box-sizing:border-box;left:377.4px;top:331.4px;width:97.2px;height:97.2px;background-color:#1A0F05;border:1.2px solid #C9A227}
+.e12{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e13{position:absolute;white-space:pre;left:490px;top:356.37px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.98px;line-height:23.98px;letter-spacing:-0.01px;color:#3A2410}
+.e14{position:absolute;white-space:pre;left:490.03px;top:384.36px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.99px;line-height:23.99px;letter-spacing:-0.02px;color:#3A2410}
+.e15{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e16{position:absolute;box-sizing:border-box;left:700px;top:355px;width:134px;height:50px;background:linear-gradient(180deg,#F6E27A 0%,#C9A227 100%)}
+.e17{position:absolute;box-sizing:border-box;left:703.5px;top:358.5px;width:127px;height:43px;border:1px solid #3A2A08}
+.e18{position:absolute;white-space:pre;left:725.51px;top:372.48px;font-family:"Cinzel",serif;font-weight:800;font-size:17px;line-height:17px;letter-spacing:2px;color:#150F03}
+.e19{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e20{position:absolute;box-sizing:border-box;left:851.25px;top:354.25px;width:123.5px;height:51.5px;background-color:#0E0C08;border:1.5px solid #C9A227}
+.e21{position:absolute;box-sizing:border-box;left:855.5px;top:358.5px;width:115px;height:43px;border:1px solid #65502A}
+.e22{position:absolute;white-space:pre;left:873.11px;top:372.49px;font-family:"Cinzel",serif;font-weight:700;font-size:16.92px;line-height:16.92px;letter-spacing:2.07px;color:#F6E27A}
+.e23{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e24{position:absolute;box-sizing:border-box;left:991px;top:354px;width:116px;height:52px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e25{position:absolute;white-space:pre;left:1021.32px;top:366.98px;font-family:"Cinzel",serif;font-weight:700;font-size:10px;line-height:10px;letter-spacing:3px;color:#3A2410}
+.e26{position:absolute;white-space:pre;left:1012.65px;top:381.76px;font-family:"Cinzel",serif;font-weight:800;font-size:18.96px;line-height:18.96px;letter-spacing:0.03px;color:#7A1218}
+.e27{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e28{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e29{position:absolute;box-sizing:border-box;left:374px;top:459px;width:290px;height:112px;background-color:rgba(0,0,0,0.45)}
+.e30{position:absolute;box-sizing:border-box;left:369px;top:453px;width:292px;height:114px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e31{position:absolute;box-sizing:border-box;left:377.4px;top:461.4px;width:97.2px;height:97.2px;background-color:#1A0F05;border:1.2px solid #C9A227}
+.e32{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e33{position:absolute;white-space:pre;left:490px;top:486.37px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.98px;line-height:23.98px;letter-spacing:-0.01px;color:#3A2410}
+.e34{position:absolute;white-space:pre;left:490.03px;top:514.36px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.99px;line-height:23.99px;letter-spacing:-0.02px;color:#3A2410}
+.e35{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e36{position:absolute;box-sizing:border-box;left:700px;top:485px;width:134px;height:50px;background:linear-gradient(180deg,#F6E27A 0%,#C9A227 100%)}
+.e37{position:absolute;box-sizing:border-box;left:703.5px;top:488.5px;width:127px;height:43px;border:1px solid #3A2A08}
+.e38{position:absolute;white-space:pre;left:725.51px;top:502.48px;font-family:"Cinzel",serif;font-weight:800;font-size:17px;line-height:17px;letter-spacing:2px;color:#150F03}
+.e39{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e40{position:absolute;box-sizing:border-box;left:851.25px;top:484.25px;width:123.5px;height:51.5px;background-color:#0E0C08;border:1.5px solid #C9A227}
+.e41{position:absolute;box-sizing:border-box;left:855.5px;top:488.5px;width:115px;height:43px;border:1px solid #65502A}
+.e42{position:absolute;white-space:pre;left:873.11px;top:502.49px;font-family:"Cinzel",serif;font-weight:700;font-size:16.92px;line-height:16.92px;letter-spacing:2.07px;color:#F6E27A}
+.e43{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e44{position:absolute;box-sizing:border-box;left:991px;top:484px;width:116px;height:52px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e45{position:absolute;white-space:pre;left:1021.32px;top:496.98px;font-family:"Cinzel",serif;font-weight:700;font-size:10px;line-height:10px;letter-spacing:3px;color:#3A2410}
+.e46{position:absolute;white-space:pre;left:1012.65px;top:511.76px;font-family:"Cinzel",serif;font-weight:800;font-size:18.96px;line-height:18.96px;letter-spacing:0.03px;color:#7A1218}
+.e47{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e48{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e49{position:absolute;box-sizing:border-box;left:374px;top:589px;width:290px;height:112px;background-color:rgba(0,0,0,0.45)}
+.e50{position:absolute;box-sizing:border-box;left:369px;top:583px;width:292px;height:114px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e51{position:absolute;box-sizing:border-box;left:377.4px;top:591.4px;width:97.2px;height:97.2px;background-color:#1A0F05;border:1.2px solid #C9A227}
+.e52{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e53{position:absolute;white-space:pre;left:490px;top:616.37px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.98px;line-height:23.98px;letter-spacing:-0.01px;color:#3A2410}
+.e54{position:absolute;white-space:pre;left:490.03px;top:644.36px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:23.99px;line-height:23.99px;letter-spacing:-0.02px;color:#3A2410}
+.e55{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e56{position:absolute;box-sizing:border-box;left:700px;top:615px;width:134px;height:50px;background:linear-gradient(180deg,#F6E27A 0%,#C9A227 100%)}
+.e57{position:absolute;box-sizing:border-box;left:703.5px;top:618.5px;width:127px;height:43px;border:1px solid #3A2A08}
+.e58{position:absolute;white-space:pre;left:725.51px;top:632.48px;font-family:"Cinzel",serif;font-weight:800;font-size:17px;line-height:17px;letter-spacing:2px;color:#150F03}
+.e59{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e60{position:absolute;box-sizing:border-box;left:851.25px;top:614.25px;width:123.5px;height:51.5px;background-color:#0E0C08;border:1.5px solid #C9A227}
+.e61{position:absolute;box-sizing:border-box;left:855.5px;top:618.5px;width:115px;height:43px;border:1px solid #65502A}
+.e62{position:absolute;white-space:pre;left:873.11px;top:632.49px;font-family:"Cinzel",serif;font-weight:700;font-size:16.92px;line-height:16.92px;letter-spacing:2.07px;color:#F6E27A}
+.e63{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e64{position:absolute;box-sizing:border-box;left:991px;top:614px;width:116px;height:52px;background-color:#E9D9B0;border:2px solid #C9A227}
+.e65{position:absolute;white-space:pre;left:1021.32px;top:626.98px;font-family:"Cinzel",serif;font-weight:700;font-size:10px;line-height:10px;letter-spacing:3px;color:#3A2410}
+.e66{position:absolute;white-space:pre;left:1012.65px;top:641.76px;font-family:"Cinzel",serif;font-weight:800;font-size:18.96px;line-height:18.96px;letter-spacing:0.03px;color:#7A1218}
+.e67{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e68{position:absolute;box-sizing:border-box;left:529px;top:723px;width:382px;height:62px;background-color:#0E0C08;border:2px solid #C9A227}
+.e69{position:absolute;box-sizing:border-box;left:535.5px;top:729.5px;width:369px;height:49px;border:1px solid #65502A}
+.e70{position:absolute;white-space:pre;left:556px;top:748.17px;font-family:"Cinzel",serif;font-weight:700;font-size:15.99px;line-height:15.99px;letter-spacing:4px;color:#FFFFFF}
+.e71{position:absolute;white-space:pre;left:792.35px;top:743.96px;font-family:"Cinzel",serif;font-weight:800;font-size:24.93px;line-height:24.93px;letter-spacing:0.04px;color:#ECD10B}
+.e72{position:absolute;box-sizing:border-box;left:0px;top:0px;width:1440px;height:136px;background-color:#0B0907}
+.e73{position:absolute;box-sizing:border-box;left:0px;top:930px;width:1440px;height:94px;background-color:#0B0907}
+.e74{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e75{position:absolute;left:52px;top:22px;width:100px;height:100px;object-fit:fill;max-width:none}
+.e76{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e77{position:absolute;white-space:pre;left:200px;top:70.77px;font-family:"Cinzel",serif;font-weight:600;font-size:14px;line-height:14px;letter-spacing:4px;color:#FFFFFF}
+.e78{position:absolute;white-space:pre;left:390px;top:70.77px;font-family:"Cinzel",serif;font-weight:600;font-size:14px;line-height:14px;letter-spacing:4px;color:#FFFFFF}
+.e79{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e80{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e81{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e82{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e83{position:absolute;white-space:pre;left:1183.64px;top:97.98px;font-family:"Cinzel",serif;font-weight:400;font-size:10px;line-height:10px;letter-spacing:3px;color:#FFFFFF}
+.e84{position:absolute;white-space:pre;left:1303.17px;top:97.98px;font-family:"Cinzel",serif;font-weight:400;font-size:10px;line-height:10px;letter-spacing:3px;color:#FFFFFF}
+.e85{position:absolute;box-sizing:border-box;left:40px;top:132px;width:1360px;height:1px;background:linear-gradient(90deg,#65502A 0%,#ECD10B 50%,#65502A 100%)}
+.e86{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e87{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.e88{position:absolute;box-sizing:border-box;left:40px;top:948px;width:1360px;height:1px;background:linear-gradient(90deg,#65502A 0%,#ECD10B 50%,#65502A 100%)}
+.e89{position:absolute;left:0;top:0;width:1440px;height:1024px;overflow:visible;pointer-events:none}
+.e90{position:absolute;white-space:pre;left:80px;top:981.98px;font-family:"Cinzel",serif;font-weight:400;font-size:10px;line-height:10px;letter-spacing:3px;color:#A9B1AE}
+.e91{position:absolute;white-space:pre;left:1083.13px;top:981.98px;font-family:"Cinzel",serif;font-weight:400;font-size:10px;line-height:10px;letter-spacing:3px;color:#A9B1AE}
+.e92{left:1155px;top:34px;width:100px;height:86px}
+.e93{left:1281px;top:34px;width:100px;height:86px}
+.e94{left:52px;top:22px;width:100px;height:100px}
+.e95{left:930px;top:724px;width:200px;height:60px}

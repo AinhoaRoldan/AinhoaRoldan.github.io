@@ -130,6 +130,10 @@ h2{font-size:clamp(2rem,4.2vw,2.9rem);color:var(--deep);margin-bottom:18px}
 .stage .zoom{position:absolute;right:12px;bottom:12px;font-size:.74rem;padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff}
 .cap{font-size:.85rem;color:#9bb8c4;margin:0}
 
+.proj+.proj{margin-top:36px}
+.proj.rev .proj-view{order:-1}
+.proj.rev .proj-top{grid-template-columns:1.1fr .9fr}
+.pcnote{margin:14px 0 0;font-size:.82rem;color:#8fb0be}
 .lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,18,24,.92);display:none;place-items:center;padding:24px;cursor:zoom-out}
 .lightbox.open{display:grid}
 .lightbox img{max-width:100%;max-height:92vh;border-radius:10px;background:#fff}
@@ -181,6 +185,7 @@ footer{background:#071a22;color:#7d98a4;text-align:center;padding:26px 24px;font
   .hero .wrap{gap:50px}.photo{order:-1;width:min(260px,64vw)}
   .float.a{left:-20px}.float.b{right:-14px}.float.c{left:-12px}
   section{padding:68px 0}
+  .proj.rev .proj-view{order:0}
   .proj-info{padding:32px 26px}.proj-info h3{font-size:1.9rem}.proj-view{padding:18px}.stage{min-height:260px}
   .seek{padding:34px 26px}.cols{gap:48px}
 }
@@ -195,7 +200,7 @@ footer{background:#071a22;color:#7d98a4;text-align:center;padding:26px 24px;font
   <ul id="menu">
     <li><a href="#sobre-mi">Sobre mí</a></li>
     <li><a href="#tecnologias">Tecnologías</a></li>
-    <li><a href="#proyecto">Proyecto</a></li>
+    <li><a href="#proyecto">Proyectos</a></li>
     <li><a href="#trayectoria">Trayectoria</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
@@ -262,15 +267,15 @@ footer{background:#071a22;color:#7d98a4;text-align:center;padding:26px 24px;font
 </div></section>
 
 <section id="proyecto"><div class="wrap reveal">
-  <div class="eyebrow">Proyecto destacado</div>
-  <h2>Nexus Travel</h2>
-  <p class="sub">Proyecto del módulo de Diseño de Interfaces Web: diseñé la identidad y la web de una agencia de viajes de empresa. Aquí puedes ver dos de sus pantallas: el inicio y la personalización del viaje.</p>
+  <div class="eyebrow">Proyectos</div>
+  <h2>Trabajos destacados</h2>
+  <p class="sub">Dos proyectos del módulo de Diseño de Interfaces Web, con su diseño y su código.</p>
 
-  <article class="proj">
+  <article class="proj" data-gallery>
     <div class="proj-top">
       <div class="proj-info">
         <span class="tag mono">Proyecto académico · 2026</span>
-        <h3>Del boceto al prototipo navegable</h3>
+        <h3>Nexus Travel</h3>
         <p>Una web para que una empresa pida un presupuesto de viaje en varios pasos. Estas son las dos pantallas que muestro: <b>Inicio</b>, donde se introduce el destino y se elige la categoría, y <b>Personalización del viaje</b>, donde se ajustan extras y preferencias con el importe actualizado al momento.</p>
         <ul class="did">
           <li><span><b>Guía de estilo</b> propia: logotipo, paleta (azul medianoche y dorado), tipografías y componentes.</span></li>
@@ -293,6 +298,42 @@ footer{background:#071a22;color:#7d98a4;text-align:center;padding:26px 24px;font
           <span class="zoom">Pulsa para ampliar</span>
         </div>
         <p class="cap" id="cap">Pantalla de inicio en alta fidelidad: buscador de viaje, categorías y cómo trabajamos.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj rev" data-gallery>
+    <div class="proj-top">
+      <div class="proj-info">
+        <span class="tag mono">Proyecto en equipo · 2026</span>
+        <h3>Alter EGO</h3>
+        <p>Tienda online de cosplay inspirada en anime y rol, con una ambientación de mazmorra y pergaminos. Proyecto del módulo de Diseño de Interfaces Web hecho en un equipo de tres personas: una web completa que funciona.</p>
+        <ul class="did">
+          <li><span><b>Más de 20 pantallas</b> maquetadas, desde el registro hasta la gestión de la tienda (almacén, turnos y proveedores).</span></li>
+          <li><span><b>Flujo de compra que funciona:</b> buscador, ficha de artículo, cesta, cupones de descuento y pago.</span></li>
+          <li><span><b>Diseñador de outfit</b> para equipar prendas y ver el precio total al momento.</span></li>
+          <li><span><b>Identidad propia:</b> logotipo, paleta dorada y tipografías Cinzel y Cormorant Garamond.</span></li>
+        </ul>
+        <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>localStorage</span><span>Figma</span><span>Diseño UI</span></div>
+        <div class="proj-btns">
+          <a class="btn p" href="alter-ego/index.html" target="_blank" rel="noopener">Probar la tienda
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+        <p class="pcnote">Pensada para pantalla de ordenador.</p>
+      </div>
+      <div class="proj-view">
+        <div class="tabs" role="tablist" aria-label="Pantallas de Alter EGO">
+          <button role="tab" aria-selected="true" data-src="img/alterego-entrada.webp" data-cap="Pantalla de entrada: la puerta de la mazmorra.">Entrada</button>
+          <button role="tab" aria-selected="false" data-src="img/alterego-portal.webp" data-cap="Portal: buscador, novedades y filtros.">Portal</button>
+          <button role="tab" aria-selected="false" data-src="img/alterego-articulo.webp" data-cap="Ficha de artículo con tallas, ficha técnica y opiniones.">Artículo</button>
+          <button role="tab" aria-selected="false" data-src="img/alterego-disena.webp" data-cap="Diseña tu cosplay: equipa las prendas y calcula el precio total.">Diseña tu cosplay</button>
+          <button role="tab" aria-selected="false" data-src="img/alterego-cesta.webp" data-cap="La cesta, en forma de cofre.">Cesta</button>
+        </div>
+        <div class="stage" title="Pulsa para ampliar">
+          <img src="img/alterego-entrada.webp" alt="Pantalla de entrada de Alter EGO" loading="lazy">
+          <span class="zoom">Pulsa para ampliar</span>
+        </div>
+        <p class="cap">Pantalla de entrada: la puerta de la mazmorra.</p>
       </div>
     </div>
   </article>
@@ -381,15 +422,17 @@ const burger=document.getElementById('burger'),menu=document.getElementById('men
 burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
 links.forEach(l=>l.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
 
-// galería del proyecto
-const img=document.getElementById('stageImg'),cap=document.getElementById('cap');
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
-  img.style.opacity=0;
-  setTimeout(()=>{img.src=b.dataset.src;img.alt=b.textContent;cap.textContent=b.dataset.cap;img.style.opacity=1},180);
-}));
+// galerías de los proyectos
 const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
-document.getElementById('stage').addEventListener('click',()=>{lbImg.src=img.src;lbImg.alt=img.alt;lb.classList.add('open')});
+document.querySelectorAll('[data-gallery]').forEach(g=>{
+  const img=g.querySelector('.stage img'),cap=g.querySelector('.cap'),tabs=g.querySelectorAll('.tabs button');
+  tabs.forEach(b=>b.addEventListener('click',()=>{
+    tabs.forEach(x=>x.setAttribute('aria-selected',x===b));
+    img.style.opacity=0;
+    setTimeout(()=>{img.src=b.dataset.src;img.alt=b.textContent;cap.textContent=b.dataset.cap;img.style.opacity=1},180);
+  }));
+  g.querySelector('.stage').addEventListener('click',()=>{lbImg.src=img.src;lbImg.alt=img.alt;lb.classList.add('open')});
+});
 lb.addEventListener('click',()=>lb.classList.remove('open'));
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
 
